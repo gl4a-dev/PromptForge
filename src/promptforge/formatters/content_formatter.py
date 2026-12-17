@@ -17,7 +17,7 @@ class ContentFormatter:
         language_identifier = self._get_language_identifier(language)
 
         return (
-            f"## {relative_path}\n\n"
+            f"## {relative_path.as_posix()}\n\n"
             f"```{language_identifier}\n"
             f"{content}"
             f"\n```\n"
