@@ -43,7 +43,7 @@ python -m pip install "promptforge @ git+<repository-url>@<version>"
 For example:
 
 ```bash
-python -m pip install "promptforge @ git+https://github.com/gl4a-dev/PromptForge.git@v2.0.0"
+python -m pip install "promptforge @ git+https://github.com/gl4a-dev/PromptForge.git@v2.0.1"
 ```
 
 ## CLI Usage
