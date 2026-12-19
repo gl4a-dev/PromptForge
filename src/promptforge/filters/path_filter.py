@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from promptforge.filters.filter import Filter
+from .filter import Filter
 from promptforge.models import ProjectFile, ProjectDirectory
 
 

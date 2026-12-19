@@ -4,10 +4,7 @@ import click
 from promptforge.cli.config import PromptForgeConfig
 from promptforge.cli.writer import PromptWriter
 from promptforge.builders.prompt_builder import PromptBuilder
-from promptforge.filters.pipline import FilterPipeline
-from promptforge.filters.filter import Filter
-from promptforge.filters.gitignore_filter import GitIgnoreFilter
-from promptforge.filters.pattern_filter import PatternFilter
+from promptforge.filters import Filter, GitIgnoreFilter, PatternFilter, FilterPipeline
 from promptforge.git.repository import GitRepository
 from promptforge.scanner.scanner import Scanner
 

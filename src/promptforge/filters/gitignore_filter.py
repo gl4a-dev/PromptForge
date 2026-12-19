@@ -1,7 +1,7 @@
 from pathlib import Path
 from pathspec import PathSpec
 
-from promptforge.filters.filter import Filter
+from .filter import Filter
 from promptforge.models import ProjectFile, ProjectDirectory
 
 class GitIgnoreFilter(Filter):

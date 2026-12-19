@@ -8,7 +8,7 @@ from promptforge.cli.main import (
     _build_prompt_forge,
 )
 from promptforge.cli.config import PromptForgeConfig
-from promptforge.filters.pattern_filter import PatternFilter
+from promptforge.filters import PatternFilter
 
 
 def test_main_generates_prompt_with_gitignore(tmp_path: Path) -> None:
