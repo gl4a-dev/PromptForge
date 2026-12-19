@@ -2,7 +2,7 @@ from pathlib import Path
 import pytest
 
 from promptforge.formatters.content_formatter import ContentFormatter
-from promptforge.readers.file_reader import FileReader
+from promptforge.readers import FileReader
 from promptforge.scanner import Scanner
 
 
