@@ -1,7 +1,7 @@
 from pathlib import Path
 import pytest
 
-from promptforge.detectors.language_detector import LanguageDetector
+from promptforge.detectors import LanguageDetector
 from promptforge.models import ProjectFile
 
 
