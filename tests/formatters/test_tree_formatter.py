@@ -2,7 +2,7 @@ from pathlib import Path
 
 from promptforge.formatters.tree_formatter import TreeFormatter
 from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_diretory import ProjectDirectory
+from promptforge.models.project_directory import ProjectDirectory
 from promptforge.models.tree_node import TreeNode
 
 

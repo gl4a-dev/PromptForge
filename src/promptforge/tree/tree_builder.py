@@ -1,5 +1,5 @@
 from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_diretory import ProjectDirectory
+from promptforge.models.project_directory import ProjectDirectory
 from promptforge.models.scan_result import ScanResult
 from promptforge.models.tree_node import TreeNode
 
