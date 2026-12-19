@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from promptforge.scanner.scanner import Scanner
-from promptforge.models.tree_node import TreeNode
+from promptforge.models import TreeNode
 from promptforge.tree.tree_builder import TreeBuilder
 
 

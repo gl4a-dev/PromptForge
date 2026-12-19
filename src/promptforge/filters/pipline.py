@@ -1,7 +1,5 @@
 from promptforge.filters.filter import Filter
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_directory import ProjectDirectory
-from promptforge.models.scan_result import ScanResult
+from promptforge.models import ProjectFile, ProjectDirectory, ScanResult
 
 
 class FilterPipeline:

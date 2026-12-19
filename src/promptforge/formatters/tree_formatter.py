@@ -1,4 +1,4 @@
-from promptforge.models.tree_node import TreeNode
+from promptforge.models import TreeNode
 
 
 class TreeFormatter:

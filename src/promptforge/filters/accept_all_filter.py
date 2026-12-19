@@ -1,6 +1,5 @@
 from promptforge.filters.filter import Filter
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_directory import ProjectDirectory
+from promptforge.models import ProjectFile, ProjectDirectory
 
 
 class AcceptAllFilter(Filter):

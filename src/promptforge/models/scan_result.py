@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_directory import ProjectDirectory
+from .project_file import ProjectFile
+from .project_directory import ProjectDirectory
 
 
 @dataclass(slots=True)

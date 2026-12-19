@@ -1,7 +1,6 @@
 from pathlib import Path
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_directory import ProjectDirectory
+from promptforge.models import ProjectFile
 from promptforge.filters.gitignore_filter import GitIgnoreFilter
 
 
