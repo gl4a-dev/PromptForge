@@ -2,7 +2,7 @@ from pathlib import Path
 import pytest
 
 from promptforge.builders.prompt_builder import PromptBuilder
-from promptforge.scanner.scanner import Scanner
+from promptforge.scanner import Scanner
 from promptforge.filters import GitIgnoreFilter, FilterPipeline
 
 
