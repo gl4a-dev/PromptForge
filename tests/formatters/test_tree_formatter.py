@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from promptforge.formatters.tree_formatter import TreeFormatter
+from promptforge.formatters import TreeFormatter
 from promptforge.models import ProjectFile, ProjectDirectory, TreeNode
 
 def test_format_empty_tree(tmp_path: Path) -> None:

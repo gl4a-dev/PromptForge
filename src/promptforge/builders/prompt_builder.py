@@ -1,5 +1,4 @@
-from promptforge.formatters.content_formatter import ContentFormatter
-from promptforge.formatters.tree_formatter import TreeFormatter
+from promptforge.formatters import ContentFormatter, TreeFormatter
 from promptforge.models import TreeNode, ScanResult
 from promptforge.readers import FileReader
 from promptforge.tree import TreeBuilder
