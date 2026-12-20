@@ -1,4 +1,4 @@
-from promptforge.models.project_file import ProjectFile
+from promptforge.models import ProjectFile
 
 
 class FileReader:

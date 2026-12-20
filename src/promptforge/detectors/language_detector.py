@@ -1,9 +1,7 @@
-from pathlib import Path
-
 from pygments.lexers import get_lexer_for_filename
 from pygments.util import ClassNotFound
 
-from promptforge.models.project_file import ProjectFile
+from promptforge.models import ProjectFile
 
 
 class LanguageDetector:

@@ -1,6 +1,6 @@
 import pytest
 
-from promptforge.cli.config import PromptForgeConfig
+from promptforge.cli import PromptForgeConfig
 
 
 def test_default_config():

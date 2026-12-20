@@ -2,13 +2,13 @@ import pytest
 from pathlib import Path
 from click.testing import CliRunner
 
-from promptforge.cli.main import (
+from promptforge.cli import (
+    PromptForgeConfig,
     main, 
     _build_filter_pipeline,
     _build_prompt_forge,
 )
-from promptforge.cli.config import PromptForgeConfig
-from promptforge.filters.pattern_filter import PatternFilter
+from promptforge.filters import PatternFilter
 
 
 def test_main_generates_prompt_with_gitignore(tmp_path: Path) -> None:

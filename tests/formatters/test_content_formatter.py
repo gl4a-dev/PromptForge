@@ -1,9 +1,9 @@
 from pathlib import Path
 import pytest
 
-from promptforge.formatters.content_formatter import ContentFormatter
-from promptforge.readers.file_reader import FileReader
-from promptforge.scanner.scanner import Scanner
+from promptforge.formatters import ContentFormatter
+from promptforge.readers import FileReader
+from promptforge.scanner import Scanner
 
 
 def test_format_relative_path(tmp_path: Path) -> None:

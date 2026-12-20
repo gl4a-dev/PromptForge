@@ -1,6 +1,5 @@
-from promptforge.detectors.language_detector import LanguageDetector
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.scan_result import ScanResult
+from promptforge.detectors import LanguageDetector
+from promptforge.models import ProjectFile, ScanResult
 
 
 class ContentFormatter:

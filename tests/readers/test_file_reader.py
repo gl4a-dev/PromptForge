@@ -1,7 +1,7 @@
 from pathlib import Path
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.readers.file_reader import FileReader
+from promptforge.models import ProjectFile
+from promptforge.readers import FileReader
 
 
 def test_read_file(tmp_path: Path) -> None:

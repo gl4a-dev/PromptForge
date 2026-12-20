@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from promptforge.git.repository import GitRepository
+from promptforge.git import GitRepository
 
 
 def test_discover_returns_scan_root_when_not_git_repository(tmp_path: Path):

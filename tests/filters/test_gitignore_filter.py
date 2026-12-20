@@ -1,8 +1,7 @@
 from pathlib import Path
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_diretory import ProjectDirectory
-from promptforge.filters.gitignore_filter import GitIgnoreFilter
+from promptforge.models import ProjectFile
+from promptforge.filters import GitIgnoreFilter
 
 
 def create_filter(

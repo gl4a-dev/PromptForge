@@ -1,15 +1,11 @@
 from pathlib import Path
 import click
 
-from promptforge.cli.config import PromptForgeConfig
-from promptforge.cli.writer import PromptWriter
-from promptforge.builders.prompt_builder import PromptBuilder
-from promptforge.filters.pipline import FilterPipeline
-from promptforge.filters.filter import Filter
-from promptforge.filters.gitignore_filter import GitIgnoreFilter
-from promptforge.filters.pattern_filter import PatternFilter
-from promptforge.git.repository import GitRepository
-from promptforge.scanner.scanner import Scanner
+from promptforge.cli import PromptForgeConfig, PromptWriter
+from promptforge.builders import PromptBuilder
+from promptforge.filters import Filter, GitIgnoreFilter, PatternFilter, FilterPipeline
+from promptforge.git import GitRepository
+from promptforge.scanner import Scanner
 
 
 def _build_filter_pipeline(

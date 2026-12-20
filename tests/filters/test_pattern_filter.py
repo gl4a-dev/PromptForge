@@ -1,7 +1,7 @@
 from pathlib import Path
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.filters.pattern_filter import PatternFilter
+from promptforge.models import ProjectFile
+from promptforge.filters import PatternFilter
 
 
 def create_filter(

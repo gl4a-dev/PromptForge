@@ -1,10 +1,9 @@
 from pathlib import Path
 import pytest
 
-from promptforge.builders.prompt_builder import PromptBuilder
-from promptforge.scanner.scanner import Scanner
-from promptforge.filters.gitignore_filter import GitIgnoreFilter
-from promptforge.filters.pipline import FilterPipeline
+from promptforge.builders import PromptBuilder
+from promptforge.scanner import Scanner
+from promptforge.filters import GitIgnoreFilter, FilterPipeline
 
 
 @pytest.mark.parametrize(

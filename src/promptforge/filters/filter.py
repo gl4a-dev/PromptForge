@@ -1,7 +1,6 @@
 from abc import ABC, abstractmethod
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_diretory import ProjectDirectory
+from promptforge.models import ProjectFile, ProjectDirectory
 
 
 class Filter(ABC):

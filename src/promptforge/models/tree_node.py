@@ -1,8 +1,8 @@
 from dataclasses import dataclass, field
 from collections.abc import Iterator
 
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.project_diretory import ProjectDirectory
+from .project_file import ProjectFile
+from .project_directory import ProjectDirectory
 
 
 @dataclass(slots=True)

@@ -1,10 +1,7 @@
-from promptforge.formatters.content_formatter import ContentFormatter
-from promptforge.formatters.tree_formatter import TreeFormatter
-from promptforge.models.project_file import ProjectFile
-from promptforge.models.tree_node import TreeNode
-from promptforge.models.scan_result import ScanResult
-from promptforge.readers.file_reader import FileReader
-from promptforge.tree.tree_builder import TreeBuilder
+from promptforge.formatters import ContentFormatter, TreeFormatter
+from promptforge.models import TreeNode, ScanResult
+from promptforge.readers import FileReader
+from promptforge.tree import TreeBuilder
 
 
 class PromptBuilder:
