@@ -3,7 +3,7 @@ import click
 
 from promptforge.cli.config import PromptForgeConfig
 from promptforge.cli.writer import PromptWriter
-from promptforge.builders.prompt_builder import PromptBuilder
+from promptforge.builders import PromptBuilder
 from promptforge.filters import Filter, GitIgnoreFilter, PatternFilter, FilterPipeline
 from promptforge.git import GitRepository
 from promptforge.scanner import Scanner
