@@ -72,7 +72,7 @@ def test_format_nested_directories(tmp_path: Path) -> None:
     ])
 
 from promptforge.scanner.scanner import Scanner
-from promptforge.tree.tree_builder import TreeBuilder
+from promptforge.tree import TreeBuilder
 
 
 def test_format_tree_builder_result(tmp_path: Path) -> None:

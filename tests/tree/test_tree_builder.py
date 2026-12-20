@@ -2,7 +2,7 @@ from pathlib import Path
 
 from promptforge.scanner import Scanner
 from promptforge.models import TreeNode
-from promptforge.tree.tree_builder import TreeBuilder
+from promptforge.tree import TreeBuilder
 
 
 def _find_child(node: TreeNode, name: str) -> TreeNode:
