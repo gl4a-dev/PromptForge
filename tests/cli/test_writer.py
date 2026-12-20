@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from promptforge.cli.writer import PromptWriter
+from promptforge.cli import PromptWriter
 
 def test_write_output_file(tmp_path: Path):
     output = tmp_path / "prompt.md"
