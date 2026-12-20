@@ -43,7 +43,7 @@ python -m pip install "promptforge @ git+<repository-url>@<version>"
 For example:
 
 ```bash
-python -m pip install "promptforge @ git+https://github.com/gl4a-dev/PromptForge.git@v2.0.1"
+python -m pip install "promptforge @ git+https://github.com/gl4a-dev/PromptForge.git@v2.1.0"
 ```
 
 ## CLI Usage
@@ -199,8 +199,8 @@ Example:
 ```python
 from pathlib import Path
 
-from promptforge.builders.prompt_builder import PromptBuilder
-from promptforge.scanner.scanner import Scanner
+from promptforge.builders import PromptBuilder
+from promptforge.scanner import Scanner
 
 
 scan_result = Scanner().scan(Path("."))
@@ -247,7 +247,7 @@ The test suite covers:
 
 ## Version
 
-Current version: **2.0.0**
+Current version: **2.1.0**
 
 ---
 

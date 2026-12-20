@@ -2,6 +2,8 @@ from pathlib import Path
 
 from promptforge.formatters import TreeFormatter
 from promptforge.models import ProjectFile, ProjectDirectory, TreeNode
+from promptforge.scanner import Scanner
+from promptforge.tree import TreeBuilder
 
 def test_format_empty_tree(tmp_path: Path) -> None:
     tree = TreeNode(
@@ -70,10 +72,6 @@ def test_format_nested_directories(tmp_path: Path) -> None:
         "        └── cli.py",
         "```",
     ])
-
-from promptforge.scanner.scanner import Scanner
-from promptforge.tree import TreeBuilder
-
 
 def test_format_tree_builder_result(tmp_path: Path) -> None:
     (tmp_path / "README.md").touch()
